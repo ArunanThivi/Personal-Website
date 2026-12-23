@@ -1,36 +1,37 @@
 {
   "files": {
-    "main.css": "/static/css/main.f084dc0b.css",
-    "main.js": "/static/js/main.d4ec86a6.js",
+    "main.css": "/static/css/main.68407efd.css",
+    "main.js": "/static/js/main.b5c0e8ba.js",
     "static/css/64.bba8fa55.chunk.css": "/static/css/64.bba8fa55.chunk.css",
     "static/js/64.56dc6704.chunk.js": "/static/js/64.56dc6704.chunk.js",
     "static/css/769.b3cbb36b.chunk.css": "/static/css/769.b3cbb36b.chunk.css",
     "static/js/769.bda0d7b7.chunk.js": "/static/js/769.bda0d7b7.chunk.js",
     "static/media/CalLogo.png": "/static/media/CalLogo.859861c5b37fb7ed7033.png",
+    "static/media/treasury.png": "/static/media/treasury.c4490ec52de33fc9a828.png",
     "static/media/Montserrat-Regular.ttf": "/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
     "static/media/ucsd.png": "/static/media/ucsd.1c45fcf78f0304b181f3.png",
     "static/media/BSALogo.png": "/static/media/BSALogo.202f66c47e4b938b842a.png",
     "static/media/uscd_mcbba.png": "/static/media/uscd_mcbba.99de7bb2aef2b25acf88.png",
     "static/media/Agustina.woff": "/static/media/Agustina.eb0c59dda4cc308cba96.woff",
+    "static/media/resume.pdf": "/static/media/resume.d48271adb77a7a7e1f7a.pdf",
     "static/media/manOnTable.svg": "/static/media/manOnTable.8f117eb207e57ed8f89d67d595aceb45.svg",
     "static/media/navidrome.png": "/static/media/navidrome.054f8ff0925219ddb98a.png",
     "static/media/CAALogo.png": "/static/media/CAALogo.9a2760eef0c59ee57297.png",
     "static/media/contactMailDark.svg": "/static/media/contactMailDark.1db650d351729a0f17b4e3104e6a7b7a.svg",
     "static/media/developerActivity.svg": "/static/media/developerActivity.2c0445cae86f4243433a2f5a22b2c031.svg",
     "static/media/Apple-Logo.png": "/static/media/Apple-Logo.4e49a19a6facda0a1f83.png",
-    "static/media/xm.jpg": "/static/media/xm.41d24a6d773d63a8e883.jpg",
     "static/media/skill.svg": "/static/media/skill.35a147662ab0a1d15e579690446e0258.svg",
     "index.html": "/index.html",
     "static/media/talksCardBack.svg": "/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
-    "main.f084dc0b.css.map": "/static/css/main.f084dc0b.css.map",
-    "main.d4ec86a6.js.map": "/static/js/main.d4ec86a6.js.map",
+    "main.68407efd.css.map": "/static/css/main.68407efd.css.map",
+    "main.b5c0e8ba.js.map": "/static/js/main.b5c0e8ba.js.map",
     "64.bba8fa55.chunk.css.map": "/static/css/64.bba8fa55.chunk.css.map",
     "64.56dc6704.chunk.js.map": "/static/js/64.56dc6704.chunk.js.map",
     "769.b3cbb36b.chunk.css.map": "/static/css/769.b3cbb36b.chunk.css.map",
     "769.bda0d7b7.chunk.js.map": "/static/js/769.bda0d7b7.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.f084dc0b.css",
-    "static/js/main.d4ec86a6.js"
+    "static/css/main.68407efd.css",
+    "static/js/main.b5c0e8ba.js"
   ]
 }
