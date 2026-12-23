@@ -23,7 +23,7 @@ const greeting = {
   username: "Arunan T",
   title: "Hey! I'm Arunan",
   subTitle: emoji(
-    "I like imagining niche ideas and engineering them into reality"
+    "I like tackling challenges and engineering scalable solutions"
     // "A naturally curious, creative, and motivated student 👨‍💻 Experienced in full stack development in node.JS/React and backend development with Python and Java."
   ),
   resumeLink: "https://cdn.arunanthivi.com/arunan_thiviyanathan_swe.pdf", // Set to empty to hide the button
@@ -177,7 +177,7 @@ const workExperiences = {
       role: "Graduate Student Researcher",
       company: "University of California",
       companylogo: require("./assets/images/ucsd.png"),
-      date: "September 2024 - March 2026",
+      date: "March 2025 - March 2026",
       desc: "Contributor to the Junkyard Computing Project",
       descBullets: [
         "Architected a distributed autograder in Go deployed on a Kubernetes cluster of repurposed Pixel Fold smartphones",
