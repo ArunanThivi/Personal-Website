@@ -38,6 +38,7 @@ const socialMediaLinks = {
   gmail: "mail@arunanthivi.com",
   instagram: "https://instagram.com/arunanthivi",
   spotify: "https://listenbrainz.org/user/arunanthivi/stats",
+  letterboxd: "https://letterboxd.com/arunanthivi/",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
@@ -55,7 +56,8 @@ const skillsSection = {
     emoji(
       "🎧 Whether I'm studying, working, or just chilling, I am ALWAYS listening to music"
     ),
-    emoji("🪛 I always have at least one random gadget I'm tinkering on")
+    emoji("🪛 I always have at least one random gadget I'm tinkering on"),
+    emoji("🎥 I balance out my career in STEM with a healthy dose of humanties: arts, books, and movies")
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
@@ -142,16 +144,25 @@ const techStack = {
   viewSkillBars: true, //Set it to true to show Proficiency Section
   experience: [
     {
-      Stack: "Systems/Infrastructure", //Insert stack or technology you have experience in
-      progressPercentage: "75%" //Insert relative proficiency in percentage
+      Stack: "Systems / Infrastructure",
+      progressPercentage: "85%",
+      level: "Primary Focus",
+      description:
+        "Cloud deployments, CI/CD release automation, container orchestration & cluster observability"
     },
     {
-      Stack: "Backend/APIs",
-      progressPercentage: "55%"
+      Stack: "Backend / APIs",
+      progressPercentage: "70%",
+      level: "Production",
+      description:
+        "Distributed services, webhook-driven pipelines, and REST/Subsonic API integrations"
     },
     {
-      Stack: "Frontend Design",
-      progressPercentage: "40%"
+      Stack: "Frontend / Embedded",
+      progressPercentage: "50%",
+      level: "Working Knowledge",
+      description:
+        "Interactive web interfaces, sports analytics charts, and ESP-32 hardware tinkering"
     }
   ],
   displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false

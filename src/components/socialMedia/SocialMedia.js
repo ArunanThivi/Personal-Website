@@ -139,6 +139,18 @@ export default function socialMedia() {
           <span></span>
         </a>
       ) : null}
+
+      {socialMediaLinks.letterboxd ? (
+        <a
+          href={socialMediaLinks.letterboxd}
+          className="icon-button letterboxd"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i className="fas fa-clapperboard"></i>
+          <span></span>
+        </a>
+      ) : null}
     </div>
   );
 }

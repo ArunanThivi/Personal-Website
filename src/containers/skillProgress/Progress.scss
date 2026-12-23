@@ -1,7 +1,7 @@
 @import "../../_globalColor";
 
 .meter {
-  height: 20px;
+  height: 14px;
   position: relative;
   background: $progressBarBackground;
   -moz-border-radius: 25px;
@@ -18,9 +18,38 @@
   background-color: $progressBarSpanBG;
   position: relative;
   overflow: hidden;
+  transition: width 0.8s ease;
 }
 .skill {
-  line-height: 3.5vw;
+  margin-bottom: 1.75rem;
+}
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+  gap: 12px;
+}
+.skill-name {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+.skill-level {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: $skillsColor;
+}
+.skill-level.dark-mode {
+  color: $progressBarSpanBG;
+}
+.skill-description {
+  margin: 0.5rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: $subTitle;
+}
+.skill-description.dark-mode {
+  color: $darkBoxShadow;
 }
 .skill-bars {
   font-size: 28px;
@@ -28,6 +57,7 @@
 }
 .skills-container {
   display: flex;
+  align-items: center;
   width: 90%;
   padding: 20px 10px;
   margin: 0px auto;
@@ -45,22 +75,11 @@
 
 /* Media Query */
 
-@media (max-width: 1456px) {
-  .skills-bar {
-    line-height: 4rem;
-  }
-  .skills-image {
-    display: none;
-    order: 2;
-  }
-}
-
 @media (max-width: 768px) {
   .skills-container {
     flex-direction: column;
   }
   .skills-bar {
-    line-height: 3rem;
     margin: 20px;
   }
   .skills-image {

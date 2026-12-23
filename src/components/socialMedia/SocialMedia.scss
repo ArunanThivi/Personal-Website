@@ -68,6 +68,10 @@
   background-color: $kaggle;
 }
 
+.letterboxd i {
+  background-color: #14181c;
+}
+
 .instagram i {
   background-color: $instagram;
 }
@@ -83,6 +87,7 @@
 .instagram i:hover,
 .stack-overflow i:hover,
 .kaggle i:hover,
+.letterboxd i:hover,
 .medium i:hover {
   background-color: $textColor;
 }
