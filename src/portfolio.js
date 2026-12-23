@@ -79,6 +79,14 @@ https://fontawesome.com/icons?d=gallery */
       fontAwesomeClassname: "fab fa-golang"
     },
     {
+      skillName: "terraform",
+      fontAwesomeClassname: "fas fa-cloud"
+    },
+    {
+      skillName: "aws",
+      fontAwesomeClassname: "fab fa-aws"
+    },
+    {
       skillName: "React",
       fontAwesomeClassname: "fab fa-react"
     },
@@ -86,15 +94,6 @@ https://fontawesome.com/icons?d=gallery */
       skillName: "nodejs",
       fontAwesomeClassname: "fab fa-node"
     },
-    {
-      skillName: "html-5",
-      fontAwesomeClassname: "fab fa-html5"
-    },
-    {
-      skillName: "css3",
-      fontAwesomeClassname: "fab fa-css3-alt"
-    },
-
     {
       skillName: "sql",
       fontAwesomeClassname: "fas fa-database"
@@ -143,15 +142,15 @@ const techStack = {
   viewSkillBars: true, //Set it to true to show Proficiency Section
   experience: [
     {
-      Stack: "Backend/APIs", //Insert stack or technology you have experience in
+      Stack: "Systems/Infrastructure", //Insert stack or technology you have experience in
       progressPercentage: "75%" //Insert relative proficiency in percentage
     },
     {
-      Stack: "Frontend",
+      Stack: "Backend/APIs",
       progressPercentage: "55%"
     },
     {
-      Stack: "Systems/Infra",
+      Stack: "Frontend Design",
       progressPercentage: "40%"
     }
   ],
@@ -164,10 +163,21 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
+      role: "Platform Engineer",
+      company: "U.S. Department of the Treasury",
+      companylogo: require("./assets/images/treasury.png"),
+      date: "May 2026 - Present",
+      desc: "Lead Platform Engineer for the Treasury Public Web Team",
+      descBullets: [
+        "Led cloud deployments, release automation and production troubleshooting for the Treasury CMS platform",
+        "Worked on standarzing publishing workflows, strengthing security and modernizing web delivery across Treasury websites",
+      ]
+    },
+    {
       role: "Graduate Student Researcher",
       company: "University of California",
       companylogo: require("./assets/images/ucsd.png"),
-      date: "September 2024 - Present",
+      date: "September 2024 - March 2026",
       desc: "Contributor to the Junkyard Computing Project",
       descBullets: [
         "Architected a distributed autograder in Go deployed on a Kubernetes cluster of repurposed Pixel Fold smartphones",
@@ -185,18 +195,6 @@ const workExperiences = {
         "Built out Risk Index feature to allow customers to customise how they assess risk in sourcing components",
         "Assisted in developing a new User Interface framework to use across all Supplyframe products",
         "Developed a tool to assist suppliers in price negotiations utilizing Chat-GPT"
-      ]
-    },
-
-    {
-      role: "Software Engineering Intern",
-      company: "Qualtrics",
-      companylogo: require("./assets/images/xm.jpg"),
-      date: "May 2022 - August 2022",
-      desc: "Worked with Ticketing team to allow clients to view and restore deleted tickets from the XM platform",
-      descBullets: [
-        "Wrote technical design specification with considerations for scalability and usability",
-        "Worked cross functionally with Product Managers, quality engineers and UI designers to solidify product requirements"
       ]
     }
   ]

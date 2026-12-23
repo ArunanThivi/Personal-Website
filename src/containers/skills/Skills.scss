@@ -15,9 +15,72 @@
   margin-bottom: 30px;
 }
 
-.skills-image-div > img {
+.skills-image-div img {
   max-width: 100%;
   height: auto;
+}
+
+.skills-flip-card {
+  perspective: 1000px;
+  cursor: pointer;
+  width: 100%;
+  outline: none;
+}
+
+.skills-flip-card-inner {
+  position: relative;
+  width: 100%;
+  transition: transform 0.6s ease;
+  transform-style: preserve-3d;
+}
+
+.skills-flip-card.is-flipped .skills-flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.skills-flip-card-front,
+.skills-flip-card-back {
+  width: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.skills-flip-card-front {
+  position: relative;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.skills-flip-card.is-flipped .skills-flip-card-front {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.skills-flip-card-back {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  transform: rotateY(180deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.skills-flip-card.is-flipped .skills-flip-card-back {
+  opacity: 1;
+  visibility: visible;
+}
+
+.skills-listenbrainz-collage {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  pointer-events: none;
+  border-radius: 12px;
 }
 
 .skills-heading {
