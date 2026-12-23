@@ -10,7 +10,7 @@ import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your
 const splashScreen = {
   enabled: true, // set false to disable splash screen
   animation: splashAnimation,
-  duration: 2000 // Set animation duration as per your animation
+  duration: 1000 // Set animation duration as per your animation
 };
 
 // Summary And Greeting Section
@@ -170,7 +170,7 @@ const workExperiences = {
       desc: "Lead Platform Engineer for the Treasury Public Web Team",
       descBullets: [
         "Led cloud deployments, release automation and production troubleshooting for the Treasury CMS platform",
-        "Worked on standarzing publishing workflows, strengthing security and modernizing web delivery across Treasury websites",
+        "Worked on standardizing publishing workflows, strengthening security and modernizing web delivery across Treasury websites"
       ]
     },
     {
@@ -182,7 +182,7 @@ const workExperiences = {
       descBullets: [
         "Architected a distributed autograder in Go deployed on a Kubernetes cluster of repurposed Pixel Fold smartphones",
         "Integrated Gradescope and GitHub Classroom webhooks to trigger containerized grading jobs upon student submission",
-        "Instrumented mobile-node cluster with Prometheus and Grafana, achieving 9̃9.6% uptime over 3 months of active use"
+        "Instrumented mobile-node cluster with Prometheus and Grafana, achieving 99.6% uptime over 3 months of active use"
       ]
     },
     {
@@ -222,7 +222,7 @@ const bigProjects = {
       footerLink: [
         {
           name: "Check it out!",
-          url: "http://club.arunanthivi.com/"
+          url: "https://club.arunanthivi.com/"
         },
         {
           name: "Frontend Code",
@@ -263,9 +263,9 @@ const achievementSection = {
 
   achievementsCards: [
     {
-      title: "Most Efficent Design (3rd)",
+      title: "Most Efficient Design (3rd)",
       subtitle:
-        "Placed 3rd in global competition for designing the most efficent image classification accelerator using Catapult HLS. Competition was sponsored by Siemens Inc..",
+        "Placed 3rd in global competition for designing the most efficient image classification accelerator using Catapult HLS. Competition was sponsored by Siemens Inc.",
       image: require("./assets/images/siemenssoftware_logo.jpg"),
       footerLink: [
         {
@@ -277,7 +277,7 @@ const achievementSection = {
     {
       title: "Best Design (3rd)",
       subtitle:
-        "Placed 3rd out of 1200 students in designing the most efficent RISC-V CPU for UC Berkeley's Computer Architecture course. Competition was sponsored by Apple Inc.",
+        "Placed 3rd out of 1200 students in designing the most efficient RISC-V CPU for UC Berkeley's Computer Architecture course. Competition was sponsored by Apple Inc.",
       image: require("./assets/images/Apple-Logo.png"),
       footerLink: [
         {
